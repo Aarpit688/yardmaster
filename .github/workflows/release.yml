@@ -338,7 +338,7 @@ jobs:
           releaseId: ${{ needs.draft.outputs.release_id }}
           # `attach` writes latest.json once all three builds are done; three jobs
           # merging one file on the release could drop each other's entries.
-          includeUpdaterJson: false
+          uploadUpdaterJson: false
       - name: Stable-name copies
         shell: bash
         run: |
