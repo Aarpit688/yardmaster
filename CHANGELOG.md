@@ -6,11 +6,23 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-26
+
+### Added
+
+- **Brazilian Portuguese.** The language picker now offers Português (Brasil).
+- Reclaim finds the ccache and sccache compiler caches.
+
 ### Changed
 
 - The main window opens on the first launch and says where Yardmaster lives after you close it.
 - On macOS, opening Yardmaster again while it runs shows the main window.
 - The macOS DMG window shows the command the first launch needs.
+
+### Fixed
+
+- On macOS, the popover opens over full-screen apps and takes the keyboard without switching apps.
+- Screen readers now read the hint for the global shortcut field.
 
 ## [0.2.0] - 2026-12-19
 
@@ -263,6 +275,7 @@ the `yardmaster-mcp` MCP server. Builds are not yet signed by Apple or Microsoft
   written as one word is now reported as the token it is (high confidence, with its
   key) instead of a medium-confidence key and value.
 
-[Unreleased]: https://github.com/bartan34/yardmaster/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/bartan34/yardmaster/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/bartan34/yardmaster/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/bartan34/yardmaster/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/bartan34/yardmaster/releases/tag/v0.1.0
